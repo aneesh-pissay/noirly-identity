@@ -510,7 +510,7 @@ export function ClientGenerator({ issuer, initialClients, isAdmin = true, initia
       >
         <div className="mb-8 space-y-4">
           {clients.length === 0 ? (
-            <p className="text-xs uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+            <p className="text-xs text-[var(--muted-foreground)]">
               No clients yet
             </p>
           ) : (
@@ -524,23 +524,23 @@ export function ClientGenerator({ issuer, initialClients, isAdmin = true, initia
                 }`}
               >
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h2 className="font-display text-lg font-semibold tracking-tight">
+                  <h2 className="font-display text-lg font-medium tracking-tight">
                     {client.name}
                   </h2>
-                  <p className="text-[10px] uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+                  <p className="text-[0.75rem] text-[var(--muted-foreground)]">
                     {ENVIRONMENT_LABEL[client.environment]}{client.environmentSet ? "" : " (not set)"} · {client.clientType} · {client.status}
                   </p>
                 </div>
-                <p className="mt-1 font-mono text-[11px] text-[var(--muted-foreground)]">
+                <p className="mt-1 font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                   {client.clientId}
                 </p>
-                <ul className="mt-3 space-y-1 break-all font-mono text-[11px] text-[var(--muted-foreground)]">
+                <ul className="mt-3 space-y-1 break-all font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                   {client.redirectUris.map((uri) => (
                     <li key={uri}>{uri}</li>
                   ))}
                 </ul>
                 {client.androidSha1Fingerprints?.length ? (
-                  <ul className="mt-2 space-y-1 break-all font-mono text-[11px] text-[var(--muted-foreground)]">
+                  <ul className="mt-2 space-y-1 break-all font-mono text-[0.75rem] text-[var(--muted-foreground)]">
                     {client.androidSha1Fingerprints.map((fp) => (
                       <li key={fp}>SHA-1 {fp}</li>
                     ))}
@@ -622,10 +622,10 @@ export function ClientGenerator({ issuer, initialClients, isAdmin = true, initia
 
         {isAdmin || editingId ? <form className="flex flex-col gap-4 border-t border-[var(--hairline)] pt-8" onSubmit={onSubmit}>
           <div>
-            <p className="text-xs font-medium uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+            <p className="text-xs font-medium text-[var(--muted-foreground)]">
               {editingId ? "Editor" : "Generator"}
             </p>
-            <h2 className="mt-2 font-display text-xl font-semibold tracking-tight">
+            <h2 className="mt-2 font-display text-xl font-medium tracking-tight">
               {editingId ? "Edit app" : "Register app"}
             </h2>
           </div>
@@ -693,7 +693,7 @@ export function ClientGenerator({ issuer, initialClients, isAdmin = true, initia
                 <option key={env} value={env}>{ENVIRONMENT_LABEL[env]}</option>
               ))}
             </select>
-            <p className="text-[10px] leading-relaxed text-[var(--muted-foreground)]">
+            <p className="text-[0.75rem] leading-relaxed text-[var(--muted-foreground)]">
               Production and staging redirect only to https on real hosts; development only to localhost. Each environment is its own client, with its own ID and secret: use Add environment on an app.
             </p>
           </div>
@@ -753,14 +753,14 @@ export function ClientGenerator({ issuer, initialClients, isAdmin = true, initia
                 }
                 placeholder="https://app.example.com/auth/frontchannel-logout"
               />
-              <p className="text-[10px] leading-relaxed text-[var(--muted-foreground)]">
+              <p className="text-[0.75rem] leading-relaxed text-[var(--muted-foreground)]">
                 When an Identity session ends, Identity POSTs a logout token to the back-channel URI.
                 The front-channel URI is loaded in a hidden frame when someone signs out in the browser,
                 for apps without a back-channel or when it fails. Leave blank for none.
               </p>
             </>
           ) : null}
-          <p className="text-[10px] leading-relaxed text-[var(--muted-foreground)]">
+          <p className="text-[0.75rem] leading-relaxed text-[var(--muted-foreground)]">
             Web apps: paste origins. Native apps: paste redirect URIs (e.g.
             noirlyflow://oauth) and optional Android SHA-1 fingerprints.
             {editingId
@@ -768,8 +768,8 @@ export function ClientGenerator({ issuer, initialClients, isAdmin = true, initia
               : null}
           </p>
           {preview && !editingId ? (
-            <div className="font-mono text-[11px] leading-relaxed text-[var(--muted-foreground)]">
-              <p className="uppercase tracking-[0.12em]">Callbacks</p>
+            <div className="font-mono text-[0.75rem] leading-relaxed text-[var(--muted-foreground)]">
+              <p className="">Callbacks</p>
               <ul className="mt-2 space-y-1 break-all">
                 {preview.redirectUris.map((uri) => (
                   <li key={uri}>{uri}</li>
@@ -781,10 +781,10 @@ export function ClientGenerator({ issuer, initialClients, isAdmin = true, initia
           {notice ? <Notice tone="success">{notice}</Notice> : null}
           {issued ? (
             <div className="rounded-xl border border-[var(--hairline)] p-3">
-              <p className="text-[11px] uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+              <p className="text-[0.75rem] text-[var(--muted-foreground)]">
                 Paste into the app env
               </p>
-              <pre className="mt-2 overflow-x-auto whitespace-pre-wrap font-mono text-[11px] leading-relaxed">
+              <pre className="mt-2 overflow-x-auto whitespace-pre-wrap font-mono text-[0.75rem] leading-relaxed">
                 {envSnippet(issuer, issued.clientId, issued.secret)}
               </pre>
               <Button

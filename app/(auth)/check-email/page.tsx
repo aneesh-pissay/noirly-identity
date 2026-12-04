@@ -129,7 +129,7 @@ function CheckEmailContent() {
     >
       {sending ? <BusyOverlay label="Sending verification email" /> : null}
       <div className="flex flex-col gap-6">
-        <p className="text-xs font-medium uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+        <p className="text-xs font-medium text-[var(--muted-foreground)]">
           Didn&apos;t receive it?
         </p>
         <form className="flex flex-col gap-4" onSubmit={resend}>
@@ -156,7 +156,7 @@ function CheckEmailContent() {
         </form>
         {message ? <Notice tone="success">{message}</Notice> : null}
         {error ? <Notice tone="error">{error}</Notice> : null}
-        <p className="text-xs font-medium uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+        <p className="text-xs font-medium text-[var(--muted-foreground)]">
           Have the code instead?
         </p>
         <form className="flex flex-col gap-4" onSubmit={verifyCode}>

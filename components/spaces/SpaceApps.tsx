@@ -62,7 +62,7 @@ export function SpaceApps({ spaceId, canManage }: { spaceId: string; canManage: 
   const unlisted = view.available.filter((a) => !view.apps.some((x) => x.appKey === a.appKey));
   return (
     <section aria-labelledby={`apps-${spaceId}`} className="space-y-3 rounded-xl border border-[var(--hairline)] p-4">
-      <h3 id={`apps-${spaceId}`} className="text-sm font-semibold">Apps</h3>
+      <h3 id={`apps-${spaceId}`} className="text-sm font-medium">Apps</h3>
       <p className="text-xs text-[var(--muted-foreground)]">
         {view.mode === "open" ? "Any Noirly app can be opened in this space." : "Only the apps listed here can be opened in this space, by the people each allows."}
       </p>

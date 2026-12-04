@@ -107,7 +107,7 @@ export function DocsNav({ nav, searchIndex, autoFocusSearch = false }: { nav: Na
   return (
     <div className="flex flex-col gap-4">
       <div>
-        <Link href="/docs" className="font-display text-base font-semibold tracking-tight text-[var(--foreground)]">
+        <Link href="/docs" className="font-display text-base font-medium tracking-tight text-[var(--foreground)]">
           Identity Docs
         </Link>
         <p className="mt-0.5 text-xs text-[var(--muted-foreground)]">Every feature, explained and shown.</p>
@@ -142,7 +142,7 @@ export function DocsNav({ nav, searchIndex, autoFocusSearch = false }: { nav: Na
                   <Link href={result.href} onClick={() => setQuery("")} onMouseEnter={() => setActive(index)}
                     className={`block rounded-lg px-2.5 py-2 text-sm ${index === active ? "bg-[var(--surface-2)]" : ""}`}>
                     <span className="block font-medium text-[var(--foreground)]">{result.title}</span>
-                    <span className="block font-mono text-[10px] uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+                    <span className="block text-[0.8125rem] text-[var(--muted-foreground)]">
                       {result.section === "Article" ? "Article" : `${result.section} · ${result.article}`}
                     </span>
                     <span className="mt-0.5 block text-xs leading-snug text-[var(--muted-foreground)]">{snippet(result.text, query)}</span>
@@ -169,7 +169,7 @@ export function DocsNav({ nav, searchIndex, autoFocusSearch = false }: { nav: Na
                       <ChevronRight size={14} aria-hidden className={`transition-transform ${expanded ? "rotate-90" : ""}`} />
                     </button>
                     <Link href={category.href} data-nav-item aria-current={pathname === category.href ? "page" : undefined}
-                      className={`flex-1 rounded-md px-1.5 py-1 font-mono text-[11px] uppercase tracking-[0.14em] ${pathname === category.href ? "text-[var(--accent)]" : "text-[var(--muted-foreground)] hover:text-[var(--foreground)]"}`}>
+                      className={`flex-1 rounded-md px-1.5 py-1 text-[0.8125rem] ${pathname === category.href ? "text-[var(--accent)]" : "text-[var(--muted-foreground)] hover:text-[var(--foreground)]"}`}>
                       {category.title}
                     </Link>
                   </div>

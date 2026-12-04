@@ -46,7 +46,7 @@ export function SecurityActivity() {
   const notable = events?.filter((e) => e.notable).length ?? 0;
 
   return <section aria-labelledby="activity-title" className="mx-auto my-8 w-full max-w-3xl space-y-5 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="activity-title" className="text-xl font-semibold">Security activity</h2>
+    <h2 id="activity-title" className="text-xl font-medium">Security activity</h2>
     <p className="text-sm opacity-75">Sign-ins and security changes on your account. If something here wasn&apos;t you, <a href="#password" className="underline">change your password</a> and check your authenticator and passkeys above.</p>
     <div role="group" aria-label="Show" className="flex flex-wrap gap-2">
       {(["", ...ACTIVITY_KINDS] as const).map((k) => (

@@ -34,7 +34,7 @@ export function DocToc({ sections, chapters, related }: Props) {
   return (
     <div className="flex flex-col gap-7 text-sm">
       <nav aria-label="On this page">
-        <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">On this page</p>
+        <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">On this page</p>
         <ul className="mt-3 flex flex-col gap-1 border-l border-[var(--hairline)]">
           {sections.map((section) => (
             <li key={section.id}>
@@ -49,14 +49,14 @@ export function DocToc({ sections, chapters, related }: Props) {
 
       {chapters.length > 1 ? (
         <div>
-          <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">Video chapters</p>
+          <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">Video chapters</p>
           <ul className="mt-3 flex flex-col gap-1">
             {chapters.map((chapter) => (
               <li key={chapter.start}>
                 <button type="button" onClick={() => seekDocVideo(chapter.start)}
                   className="flex w-full items-baseline justify-between gap-3 rounded-md py-0.5 text-left text-[var(--muted-foreground)] hover:text-[var(--foreground)]">
                   <span>{chapter.title}</span>
-                  <span className="font-mono text-[11px]">{clock(chapter.start)}</span>
+                  <span className="font-mono text-[0.75rem]">{clock(chapter.start)}</span>
                 </button>
               </li>
             ))}
@@ -66,7 +66,7 @@ export function DocToc({ sections, chapters, related }: Props) {
 
       {related.length ? (
         <div>
-          <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">Related</p>
+          <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">Related</p>
           <ul className="mt-3 flex flex-col gap-1">
             {related.map((item) => (
               <li key={item.href}>
@@ -84,7 +84,7 @@ export function DocToc({ sections, chapters, related }: Props) {
 export function SeekButton({ seconds, label }: { seconds: number; label: string }) {
   return (
     <button type="button" onClick={() => seekDocVideo(seconds)} aria-label={`Play from ${clock(seconds)}: ${label}`}
-      className="shrink-0 rounded-md border border-[var(--hairline)] px-1.5 py-0.5 font-mono text-[11px] text-[var(--muted-foreground)] hover:border-[var(--accent)] hover:text-[var(--accent)]">
+      className="shrink-0 rounded-md border border-[var(--hairline)] px-1.5 py-0.5 font-mono text-[0.75rem] text-[var(--muted-foreground)] hover:border-[var(--accent)] hover:text-[var(--accent)]">
       {clock(seconds)}
     </button>
   );

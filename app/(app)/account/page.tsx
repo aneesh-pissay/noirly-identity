@@ -49,7 +49,7 @@ export default async function AccountHomePage({ searchParams }: { searchParams: 
       <AccountPageHeader title={`Hi, ${user.firstName || user.displayName}`} lead="Your Noirly account: one sign-in for Flow, Ledger and every Noirly app." />
 
       <section aria-labelledby="checkup-title" className="mb-8 rounded-2xl border border-[var(--hairline)] p-6">
-        <h2 id="checkup-title" className="text-xl font-semibold">Security checkup</h2>
+        <h2 id="checkup-title" className="text-xl font-medium">Security checkup</h2>
         {overview.checkup.length === 0 ? (
           <p className="mt-3 flex items-start gap-3 text-sm">
             <CheckCircle2 size={20} aria-hidden className="mt-0.5 shrink-0 text-[var(--success,#3ddc97)]" />

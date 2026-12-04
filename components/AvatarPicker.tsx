@@ -66,7 +66,7 @@ export function AvatarPicker({ avatarUrl, name, onChange }: Props) {
           // eslint-disable-next-line @next/next/no-img-element -- served by Identity or Google, already sized
           <img src={avatarUrl} alt="Your profile photo" width={72} height={72} className="h-18 w-18 rounded-full object-cover" referrerPolicy="no-referrer" />
         ) : (
-          <span aria-hidden className="flex h-18 w-18 items-center justify-center rounded-full bg-[var(--surface-2)] text-lg font-semibold">{initials}</span>
+          <span aria-hidden className="flex h-18 w-18 items-center justify-center rounded-full bg-[var(--surface-2)] text-lg font-medium">{initials}</span>
         )}
         <div className="flex flex-wrap gap-2">
           <label className={`${button} cursor-pointer`}>

@@ -68,7 +68,7 @@ export function DeviceSessions() {
   const others = sessions?.filter((s) => !s.current).length ?? 0;
 
   return <section aria-labelledby="devices-title" className="mx-auto my-8 w-full max-w-3xl space-y-5 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="devices-title" className="text-xl font-semibold">Devices and sessions</h2>
+    <h2 id="devices-title" className="text-xl font-medium">Devices and sessions</h2>
     <p className="text-sm opacity-75">Everywhere your account is signed in. Don&apos;t recognise one? Sign it out and change your password. Signing out a device also signs it out of the apps it opened; you can also sign out of one app and stay signed in to the rest.</p>
     {message && <p role="status" className="text-sm">{message}</p>}
     {!sessions ? <p role="status">Loading devices…</p> : <>

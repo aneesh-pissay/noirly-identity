@@ -31,14 +31,14 @@ export default async function ManageAccountPage() {
       <AccountPageHeader title="Account" lead="Your spaces, tools, and the bigger changes: merging two accounts, freezing, or closing your account." />
       <AccountSections>
         <section aria-labelledby="spaces-title" className={`${card} space-y-2`}>
-          <h2 id="spaces-title" className="text-xl font-semibold">Spaces</h2>
+          <h2 id="spaces-title" className="text-xl font-medium">Spaces</h2>
           <p className="text-sm text-[var(--muted-foreground)]">Teams you belong to across every Noirly app: a household, a club or a company.</p>
           <Link href="/spaces" className="inline-block text-sm underline">Open your spaces</Link>
         </section>
 
         {isAdmin || ownsApps ? (
           <section aria-labelledby="tools-title" className={`${card} space-y-3`}>
-            <h2 id="tools-title" className="text-xl font-semibold">{isAdmin ? "Admin tools" : "Your apps"}</h2>
+            <h2 id="tools-title" className="text-xl font-medium">{isAdmin ? "Admin tools" : "Your apps"}</h2>
             <ul className="grid gap-3 sm:grid-cols-2">
               {(isAdmin ? ADMIN_TOOLS : ADMIN_TOOLS.slice(0, 1)).map((tool) => (
                 <li key={tool.href}>
@@ -56,7 +56,7 @@ export default async function ManageAccountPage() {
         <FreezeAccount />
 
         <section aria-labelledby="close-title" className={`${card} space-y-2`}>
-          <h2 id="close-title" className="text-xl font-semibold">Close your account</h2>
+          <h2 id="close-title" className="text-xl font-medium">Close your account</h2>
           <p className="text-sm text-[var(--muted-foreground)]">
             Your account is locked at once and deleted after 14 days, with your data in every Noirly app. Until then, the email we send you can undo it.
             Get a copy of your data first on <Link href="/account/privacy" className="underline">Privacy and apps</Link>.

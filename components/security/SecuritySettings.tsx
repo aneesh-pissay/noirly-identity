@@ -56,7 +56,7 @@ export function SecuritySettings({ mfaFor = null, returnTo = null }: { mfaFor?: 
       : "Passkey saved. Other Identity sessions have been signed out.");
   }
   return <section aria-labelledby="security-title" className="mx-auto my-8 w-full max-w-3xl space-y-6 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="security-title" className="text-xl font-semibold">Sign-in security</h2>
+    <h2 id="security-title" className="text-xl font-medium">Sign-in security</h2>
     <p className="text-sm opacity-75">Use an authenticator app or a passkey to protect your account. Changing these settings requires a sign-in within the last five minutes.</p>
     <a href="/login?return_to=%2Faccount%2Fsecurity&reauth=1" className="text-sm underline">Sign in again to change security settings</a>
     {message && <p role="status" className="text-sm">{message}</p>}

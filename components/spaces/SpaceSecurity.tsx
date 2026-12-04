@@ -59,7 +59,7 @@ export function SpaceSecurity({ spaceId, canManage }: { spaceId: string; canMana
   };
   return (
     <section aria-labelledby={`security-${spaceId}`} className="space-y-3 rounded-xl border border-[var(--hairline)] p-4">
-      <h3 id={`security-${spaceId}`} className="text-sm font-semibold">Sign-in and sessions</h3>
+      <h3 id={`security-${spaceId}`} className="text-sm font-medium">Sign-in and sessions</h3>
       {message ? <p role="status" className="text-xs">{message}</p> : null}
       <fieldset className="space-y-1">
         <legend className="text-xs text-[var(--muted-foreground)]">

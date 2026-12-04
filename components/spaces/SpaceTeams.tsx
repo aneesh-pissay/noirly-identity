@@ -96,7 +96,7 @@ export function SpaceTeams({ spaceId, members, canManage }: { spaceId: string; m
 
   return (
     <section aria-labelledby={`teams-${spaceId}`} className="space-y-3 rounded-xl border border-[var(--hairline)] p-4">
-      <h3 id={`teams-${spaceId}`} className="text-sm font-semibold">Teams</h3>
+      <h3 id={`teams-${spaceId}`} className="text-sm font-medium">Teams</h3>
       <p className="text-xs text-[var(--muted-foreground)]">Groups inside the space. Someone in a sub-team counts as in the teams above it too.</p>
       {message ? <p role="status" className="text-xs">{message}</p> : null}
       {branch(null, 0)}

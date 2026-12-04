@@ -35,7 +35,7 @@ export function LegalPage({
 export function LegalSection({ id, title, children }: { id?: string; title: string; children: ReactNode }) {
   return (
     <section id={id} aria-labelledby={id ? `${id}-title` : undefined} className="flex scroll-mt-28 flex-col gap-3">
-      <h2 id={id ? `${id}-title` : undefined} className="font-display text-xl font-semibold tracking-tight text-[var(--text)]">
+      <h2 id={id ? `${id}-title` : undefined} className="font-display text-xl font-medium tracking-tight text-[var(--text)]">
         {title}
       </h2>
       <div className="copy flex flex-col gap-3 [&_a]:underline [&_a]:underline-offset-4 [&_li]:ml-5 [&_li]:list-disc [&_strong]:text-[var(--text)] [&_ul]:flex [&_ul]:flex-col [&_ul]:gap-1.5">

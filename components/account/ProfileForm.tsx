@@ -49,7 +49,7 @@ export function ProfileForm({ initialUser }: { initialUser: PublicUser }) {
   return (
     <section aria-labelledby="profile-title" className="space-y-5 rounded-2xl border border-[var(--hairline)] p-6">
       <div>
-        <h2 id="profile-title" className="text-xl font-semibold">Name and photo</h2>
+        <h2 id="profile-title" className="text-xl font-medium">Name and photo</h2>
         <p className="mt-1 text-sm text-[var(--muted-foreground)]">How you appear in Flow, Ledger and every Noirly app you allow.</p>
       </div>
       <AvatarPicker avatarUrl={user.avatarUrl} name={user.displayName} onChange={(avatarUrl) => setUser((current) => ({ ...current, avatarUrl }))} />

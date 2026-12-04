@@ -42,7 +42,7 @@ export function PasswordForm({ hasPassword, breached }: { hasPassword: boolean; 
   return (
     <section id="password" aria-labelledby="password-title" className="scroll-mt-8 space-y-4 rounded-2xl border border-[var(--hairline)] p-6">
       <div>
-        <h2 id="password-title" className="text-xl font-semibold">Password</h2>
+        <h2 id="password-title" className="text-xl font-medium">Password</h2>
         <p className="mt-1 text-sm text-[var(--muted-foreground)]">Changing it signs you out on your other devices.</p>
       </div>
       {breached ? (

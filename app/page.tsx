@@ -84,7 +84,7 @@ export default function Home() {
           <div className="mx-auto flex max-w-3xl flex-col items-center text-center">
             <BrandMark className="size-[4.25rem] md:size-20" />
             <p className="eyebrow mt-7">Accounts &amp; single sign-on</p>
-            <h1 className="display-lg mt-4 text-balance">One sign-in for every Noirly app.</h1>
+            <h1 className="display-lg mt-4 text-balance">One sign-in for every Noirly app</h1>
             <p className="lede mt-5 text-center">
               Passkeys and two-step verification for you; spaces, single sign-on and provisioning for your team. No new
               password for each app.
@@ -98,7 +98,7 @@ export default function Home() {
                 <Link href="/register">Create account</Link>
               </Button>
             </div>
-            <p className="meta mt-4">
+            <p className="field-hint mt-4">
               One account for Flow, Ledger and more ·{" "}
               <Link href="/docs" className="underline-offset-4 hover:text-[var(--text)] hover:underline">
                 Read the docs

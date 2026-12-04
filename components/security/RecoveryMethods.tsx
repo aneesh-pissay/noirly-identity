@@ -39,7 +39,7 @@ export function RecoveryMethods() {
   }
 
   return <section aria-labelledby="recovery-methods-title" className="mx-auto my-8 w-full max-w-3xl space-y-4 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="recovery-methods-title" className="text-xl font-semibold">Recovery address</h2>
+    <h2 id="recovery-methods-title" className="text-xl font-medium">Recovery address</h2>
     <p className="text-sm opacity-75">If you ever lose your second step, a code sent to this address proves it&apos;s you and shortens the wait to remove it. It&apos;s never used to sign in, and apps never see it. Changes need a recent sign-in.</p>
     {message && (
       <p role="status" className="text-sm">

@@ -65,7 +65,7 @@ export function AccountNav({ user, isAdmin, ownsApps }: Props) {
 
   return (
     <>
-      <nav aria-label="Account" className="sticky top-0 z-10 -mx-4 mb-6 overflow-x-auto border-b border-[var(--hairline)] bg-[var(--bg)]/90 px-4 py-2 backdrop-blur md:hidden">
+      <nav aria-label="Account" className="sticky top-0 z-10 -mx-4 mb-6 overflow-x-auto border-b border-[var(--hairline)] bg-[var(--bg)]/90 px-4 py-2 md:hidden">
         <ul className="flex gap-1">
           {ACCOUNT_AREAS.map((item) => {
             const active = isCurrent(pathname, item.href);

@@ -61,7 +61,7 @@ export function ConnectedApps() {
   }, []);
 
   return <section aria-labelledby="apps-title" className="mx-auto my-8 w-full max-w-3xl space-y-5 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="apps-title" className="text-xl font-semibold">Apps using your account</h2>
+    <h2 id="apps-title" className="text-xl font-medium">Apps using your account</h2>
     <p className="text-sm opacity-75">Each app that has signed you in, what it can see about you and since when, and when it last looked. Remove an app&apos;s access and it has to ask you again.</p>
     {message && <p role="status" className="text-sm">{message}</p>}
     {!apps ? (!message && <p role="status">Loading apps…</p>) : apps.length === 0 ? <p className="text-sm opacity-75">No apps have signed you in yet.</p> : (

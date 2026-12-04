@@ -59,7 +59,7 @@ export function SessionLifetime() {
     .filter((s) => s === null || !loaded || s <= loaded.defaultAbsoluteSeconds);
 
   return <section aria-labelledby="lifetime-title" className="mx-auto my-8 w-full max-w-3xl space-y-5 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="lifetime-title" className="text-xl font-semibold">How long you stay signed in</h2>
+    <h2 id="lifetime-title" className="text-xl font-medium">How long you stay signed in</h2>
     <p className="text-sm opacity-75">Shorter sessions mean a lost or shared device stays signed in for less time. This applies to every device now, not just new sign-ins. Changing it needs a fresh sign-in.</p>
     {loaded?.effective && (loaded.effective.idleSeconds !== loaded.policy.idleSeconds || loaded.effective.absoluteSeconds !== loaded.policy.absoluteSeconds) ? (
       <p className="text-sm">

@@ -36,7 +36,7 @@ export function JoinableSpaces() {
   if (!spaces.length && !message) return null;
   return (
     <section aria-labelledby="joinable-title" className="mx-auto my-6 w-full max-w-3xl space-y-3 rounded-2xl border border-[var(--hairline)] p-6">
-      <h2 id="joinable-title" className="text-lg font-semibold">Spaces you can join</h2>
+      <h2 id="joinable-title" className="text-lg font-medium">Spaces you can join</h2>
       {message ? <p role="status" className="text-sm">{message}</p> : null}
       <ul className="divide-y divide-[var(--hairline)]">
         {spaces.map((space) => (

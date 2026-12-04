@@ -34,7 +34,7 @@ export function DataExports() {
   }
 
   return <section aria-labelledby="exports-title" className="mx-auto my-8 w-full max-w-3xl space-y-3 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="exports-title" className="text-xl font-semibold">Your data from every Noirly app</h2>
+    <h2 id="exports-title" className="text-xl font-medium">Your data from every Noirly app</h2>
     <p className="text-sm opacity-75">One download with what Noirly Identity and each Noirly app you use hold about you. Apps answer within minutes; we email you when it&apos;s ready. Downloads last a week.</p>
     {message && <p role="status" className="text-sm">{message}</p>}
     <button type="button" disabled={busy} onClick={() => void start()} className="rounded-xl border border-[var(--hairline)] px-3 py-2 text-sm disabled:opacity-50">Get my data</button>

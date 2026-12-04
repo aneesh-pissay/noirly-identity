@@ -36,7 +36,7 @@ export function MergeAccounts() {
   }
 
   return <section aria-labelledby="merge-title" className="mx-auto my-8 w-full max-w-3xl space-y-5 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="merge-title" className="text-xl font-semibold">Merge another account into this one</h2>
+    <h2 id="merge-title" className="text-xl font-medium">Merge another account into this one</h2>
     <p className="text-sm opacity-75">If you have two Noirly accounts, bring the other one&apos;s sign-ins, addresses and spaces here and close it. Apps are told, so they can move what they hold. Asking and completing need a sign-in within the last five minutes.</p>
     {message && <p role="status" className="text-sm">{message}</p>}
     {done ? (

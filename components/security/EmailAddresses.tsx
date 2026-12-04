@@ -39,7 +39,7 @@ export function EmailAddresses() {
   }
 
   return <section aria-labelledby="emails-title" className="mx-auto my-8 w-full max-w-3xl space-y-5 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="emails-title" className="text-xl font-semibold">Email addresses</h2>
+    <h2 id="emails-title" className="text-xl font-medium">Email addresses</h2>
     <p className="text-sm opacity-75">Your primary address is where sign-in links and security notices go, and what Noirly apps see. Other addresses can be made primary once confirmed. Changing the primary one needs a sign-in within the last five minutes, and the old address gets a link to undo it for seven days.</p>
     {message && <p role="status" className="text-sm">{message}</p>}
     {!data ? <p role="status">Loading email addresses…</p> : <>

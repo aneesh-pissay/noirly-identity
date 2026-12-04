@@ -106,17 +106,17 @@ export function ApiResourcesManager({ initialResources, clients }: Props) {
       >
         <div className="mb-8 space-y-4">
           {resources.length === 0 ? (
-            <p className="text-xs uppercase tracking-[0.12em] text-[var(--muted-foreground)]">No APIs yet</p>
+            <p className="text-xs text-[var(--muted-foreground)]">No APIs yet</p>
           ) : (
             resources.map((resource) => (
               <article key={resource.identifier} data-api={resource.identifier} className="rounded-xl border border-[var(--hairline)] p-4">
                 <div className="flex flex-wrap items-baseline justify-between gap-2">
-                  <h2 className="font-display text-lg font-semibold tracking-tight">{resource.name}</h2>
-                  <p className="text-[10px] uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+                  <h2 className="font-display text-lg font-medium tracking-tight">{resource.name}</h2>
+                  <p className="text-[0.75rem] text-[var(--muted-foreground)]">
                     {resource.status} · tokens last {Math.round(resource.accessTokenTtlSeconds / 60)} min
                   </p>
                 </div>
-                <p className="mt-1 break-all font-mono text-[11px] text-[var(--muted-foreground)]">{resource.identifier}</p>
+                <p className="mt-1 break-all font-mono text-[0.75rem] text-[var(--muted-foreground)]">{resource.identifier}</p>
                 {resource.scopes.length ? (
                   <ul aria-label={`Scopes of ${resource.name}`} className="mt-3 space-y-1 text-sm">
                     {resource.scopes.map((s) => (
@@ -139,7 +139,7 @@ export function ApiResourcesManager({ initialResources, clients }: Props) {
         </div>
 
         <form className="flex flex-col gap-4 border-t border-[var(--hairline)] pt-8" onSubmit={(e) => void onSubmit(e)}>
-          <h2 className="font-display text-xl font-semibold tracking-tight">{editing ? "Edit API" : "Register API"}</h2>
+          <h2 className="font-display text-xl font-medium tracking-tight">{editing ? "Edit API" : "Register API"}</h2>
           <FormField label="Name" name="name" value={form.name} onChange={(e) => setForm((f) => ({ ...f, name: e.target.value }))} placeholder="Ledger API" required />
           <FormField
             label="Identifier"
@@ -164,7 +164,7 @@ export function ApiResourcesManager({ initialResources, clients }: Props) {
             {clients.map((client) => (
               <label key={client.clientId} className="flex items-center gap-2 text-sm">
                 <input type="checkbox" checked={form.allowed.includes(client.clientId)} onChange={() => toggleAllowed(client.clientId)} />
-                {client.name} <span className="font-mono text-[11px] text-[var(--muted-foreground)]">{client.clientId}</span>
+                {client.name} <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">{client.clientId}</span>
               </label>
             ))}
           </fieldset>
@@ -187,7 +187,7 @@ export function ApiResourcesManager({ initialResources, clients }: Props) {
               <option value="disabled">Disabled (no new tokens)</option>
             </select>
           </div>
-          <p className="text-[10px] leading-relaxed text-[var(--muted-foreground)]">
+          <p className="text-[0.75rem] leading-relaxed text-[var(--muted-foreground)]">
             Scopes: one per line, with an optional description after a colon; people see the description when an app asks. Machine access: one app per line, its client ID, a colon, then the scopes it may have. Only confidential apps can use it.
           </p>
           {error ? <Notice tone="error">{error}</Notice> : null}

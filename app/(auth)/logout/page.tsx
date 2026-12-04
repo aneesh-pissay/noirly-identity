@@ -17,6 +17,6 @@ function Confirmation() {
       window.location.assign(result.redirectTo ?? "/login?logged_out=1");
     } catch { setError("Unable to sign out. Please try again."); setBusy(false); }
   }
-  return <main className="mx-auto max-w-md space-y-5 px-6 py-12"><h1 className="text-2xl font-semibold">Sign out of Noirly Identity?</h1><p>This ends your current Identity session, and signs you out of the Noirly apps you opened with it.</p>{error && <p role="alert">{error}</p>}<button className="rounded-xl border px-4 py-3 disabled:opacity-50" disabled={busy} onClick={() => void logout()}>{busy ? "Signing out…" : "Sign out"}</button><a className="ml-4 underline" href="/account">Cancel</a></main>;
+  return <main className="mx-auto max-w-md space-y-5 px-6 py-12"><h1 className="text-2xl font-medium">Sign out of Noirly Identity?</h1><p>This ends your current Identity session, and signs you out of the Noirly apps you opened with it.</p>{error && <p role="alert">{error}</p>}<button className="rounded-xl border px-4 py-3 disabled:opacity-50" disabled={busy} onClick={() => void logout()}>{busy ? "Signing out…" : "Sign out"}</button><a className="ml-4 underline" href="/account">Cancel</a></main>;
 }
 export default function LogoutPage() { return <Suspense><Confirmation /></Suspense>; }

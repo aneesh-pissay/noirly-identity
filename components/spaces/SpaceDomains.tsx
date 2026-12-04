@@ -49,7 +49,7 @@ export function SpaceDomains({ spaceId, isOwner }: { spaceId: string; isOwner: b
   if (!domains || (!isOwner && domains.length === 0)) return null;
   return (
     <section aria-labelledby={`domains-${spaceId}`} className="space-y-3 rounded-xl border border-[var(--hairline)] p-4">
-      <h3 id={`domains-${spaceId}`} className="text-sm font-semibold">Business domains</h3>
+      <h3 id={`domains-${spaceId}`} className="text-sm font-medium">Business domains</h3>
       <p className="text-xs text-[var(--muted-foreground)]">
         Prove the space owns a domain with a DNS TXT record. Then you can let anyone with a confirmed address there join without an invitation.
       </p>
@@ -61,7 +61,7 @@ export function SpaceDomains({ spaceId, isOwner }: { spaceId: string; isOwner: b
               {d.domain} <span className="text-xs font-normal text-[var(--muted-foreground)]">{d.verified ? "verified" : "not verified yet"}</span>
             </p>
             {!d.verified ? (
-              <p className="break-all font-mono text-[11px] text-[var(--muted-foreground)]">TXT {d.txtName} = {d.txtValue}</p>
+              <p className="break-all font-mono text-[0.75rem] text-[var(--muted-foreground)]">TXT {d.txtName} = {d.txtValue}</p>
             ) : null}
             {isOwner ? (
               <div className="flex flex-wrap items-center gap-2 text-xs">

@@ -14,9 +14,9 @@ export function MobileLoginApproval({ request, appName, email }: { request: stri
     catch (error) { setError(error instanceof Error ? error.message : "Approval failed"); }
     finally { setBusy(false); }
   }
-  if (done) return <div className="space-y-4"><h1 className="text-2xl font-semibold">You’re signed in</h1><p>Return to the mobile app to continue.</p><a href="noirlyflow://signin-approved" className="underline">Open Flow</a></div>;
+  if (done) return <div className="space-y-4"><h1 className="text-2xl font-medium">You’re signed in</h1><p>Return to the mobile app to continue.</p><a href="noirlyflow://signin-approved" className="underline">Open Flow</a></div>;
   return <form onSubmit={approve} className="space-y-5">
-    <h1 className="text-2xl font-semibold">Sign in to {appName}</h1>
+    <h1 className="text-2xl font-medium">Sign in to {appName}</h1>
     <p>Continue as <strong>{email}</strong>.</p>
     <p className="text-sm">Enter the six-digit code shown in your mobile app. Only approve a sign-in you started yourself.</p>
     <FormField label="Code shown in the mobile app" value={code} onChange={(event) => setCode(event.target.value)} inputMode="numeric" maxLength={6} required />

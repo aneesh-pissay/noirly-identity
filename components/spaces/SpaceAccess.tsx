@@ -92,14 +92,14 @@ export function SpaceAccess({ spaceId, members, canManage }: { spaceId: string; 
 
   return (
     <section aria-labelledby={`access-${spaceId}`} className="space-y-3 rounded-xl border border-[var(--hairline)] p-4">
-      <h3 id={`access-${spaceId}`} className="text-sm font-semibold">Access</h3>
+      <h3 id={`access-${spaceId}`} className="text-sm font-medium">Access</h3>
       <p className="text-xs text-[var(--muted-foreground)]">Roles grant permissions in apps that ask Identity. Nothing is allowed unless a role grants it.</p>
       {message ? <p role="status" className="text-xs">{message}</p> : null}
 
       <ul aria-label="Roles" className="space-y-1 text-sm">
         {roles.map((role) => (
           <li key={role.id}>
-            <span className="font-medium">{role.name}</span> <span className="font-mono text-[11px] text-[var(--muted-foreground)]">{role.permissions.join(" ")}</span>
+            <span className="font-medium">{role.name}</span> <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">{role.permissions.join(" ")}</span>
             <ul className="ml-4 text-xs text-[var(--muted-foreground)]">
               {assignments.filter((a) => a.roleId === role.id).map((a) => (
                 <li key={a.id}>

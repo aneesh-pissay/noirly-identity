@@ -75,7 +75,7 @@ export function SpaceSso({ spaceId, isOwner }: { spaceId: string; isOwner: boole
 
   return (
     <section aria-labelledby={`sso-${spaceId}`} className="space-y-3 rounded-xl border border-[var(--hairline)] p-4">
-      <h3 id={`sso-${spaceId}`} className="text-sm font-semibold">Single sign-on</h3>
+      <h3 id={`sso-${spaceId}`} className="text-sm font-medium">Single sign-on</h3>
       <p className="text-xs text-[var(--muted-foreground)]">People at your verified domains sign in through your own identity provider. Setup guides for Entra ID and Okta are in the docs (SSO.md).</p>
       {message ? <p role="status" className="text-xs">{message}</p> : null}
 

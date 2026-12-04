@@ -53,14 +53,14 @@ export function FormTextarea({
 export function BusyOverlay({ label = "Working" }: { label?: string }) {
   return (
     <div
-      className="fixed inset-0 z-50 flex items-center justify-center bg-[var(--background)]/85 backdrop-blur-sm"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-[var(--background)]/85"
       role="status"
       aria-live="polite"
       aria-busy="true"
     >
       <div className="flex flex-col items-center gap-3 px-6">
         <Loader2 className="h-8 w-8 animate-spin text-[var(--accent)]" />
-        <p className="text-xs font-medium uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+        <p className="text-xs font-medium text-[var(--muted-foreground)]">
           {label}
         </p>
       </div>

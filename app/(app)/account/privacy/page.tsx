@@ -20,7 +20,7 @@ export default async function PrivacyPage() {
         <ConnectedApps />
         <section aria-labelledby="holds-title" className="space-y-4 rounded-2xl border border-[var(--hairline)] p-6">
           <div>
-            <h2 id="holds-title" className="text-xl font-semibold">What Identity keeps</h2>
+            <h2 id="holds-title" className="text-xl font-medium">What Identity keeps</h2>
             <p className="mt-1 text-sm text-[var(--muted-foreground)]">What Noirly Identity holds about you, why, and for how long. Apps keep their own data.</p>
           </div>
           <ul aria-label="What Identity holds" className="divide-y divide-[var(--hairline)]">

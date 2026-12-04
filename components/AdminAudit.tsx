@@ -82,14 +82,14 @@ export function AdminAudit({ initial }: { initial: Record<string, string> }) {
           <li key={e.id} className="py-2">
             <span className="font-mono">{new Date(e.at).toLocaleString()}</span> · <strong>{e.action}</strong> · {e.stream}
             {e.subjectId ? ` · account ${e.subjectId}` : ""}{e.actorId && e.actorId !== e.subjectId ? ` · by ${e.actorId}` : ""}{e.clientId ? ` · ${e.clientId}` : ""}{e.ipAddress ? ` · ${e.ipAddress}` : ""}
-            {e.data ? <pre className="mt-1 overflow-x-auto whitespace-pre-wrap text-[11px] text-[var(--muted-foreground)]">{JSON.stringify(e.data)}</pre> : null}
+            {e.data ? <pre className="mt-1 overflow-x-auto whitespace-pre-wrap text-[0.75rem] text-[var(--muted-foreground)]">{JSON.stringify(e.data)}</pre> : null}
           </li>
         ))}
       </ul>
       {next ? <button type="button" className="text-sm underline" onClick={() => void run(next)}>Older</button> : null}
 
       <section aria-labelledby="export-title" className="mt-8 space-y-2 border-t border-[var(--hairline)] pt-6 text-sm">
-        <h2 id="export-title" className="text-lg font-semibold">Export</h2>
+        <h2 id="export-title" className="text-lg font-medium">Export</h2>
         <p className="text-xs text-[var(--muted-foreground)]">The dates above (or the last 30 days), with each event&apos;s hash.</p>
         <p className="flex flex-wrap gap-3">
           <a className="underline" href={exportUrl("auth", "jsonl")}>Sign-in events (JSON lines)</a>
@@ -100,7 +100,7 @@ export function AdminAudit({ initial }: { initial: Record<string, string> }) {
       </section>
 
       <section aria-labelledby="retention-title" className="mt-6 space-y-2 text-sm">
-        <h2 id="retention-title" className="text-lg font-semibold">Retention</h2>
+        <h2 id="retention-title" className="text-lg font-medium">Retention</h2>
         {retention ? (
           <form className="flex flex-wrap items-end gap-2" onSubmit={(e: FormEvent) => {
             e.preventDefault();
@@ -117,7 +117,7 @@ export function AdminAudit({ initial }: { initial: Record<string, string> }) {
       </section>
 
       <section aria-labelledby="rules-title" className="mt-6 space-y-2 text-sm">
-        <h2 id="rules-title" className="text-lg font-semibold">Alerts</h2>
+        <h2 id="rules-title" className="text-lg font-medium">Alerts</h2>
         <ul className="space-y-1 text-xs">
           {rules.map((r) => (
             <li key={r.id}>

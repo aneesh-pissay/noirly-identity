@@ -32,7 +32,7 @@ function Verification() {
     finally { setBusy(false); }
   }
   return <main className="mx-auto w-full max-w-md space-y-5 px-6 py-12">
-    <h1 className="text-2xl font-semibold">{stepUp ? "Confirm it's you" : "Verify your sign-in"}</h1>
+    <h1 className="text-2xl font-medium">{stepUp ? "Confirm it's you" : "Verify your sign-in"}</h1>
     <p className="text-sm opacity-75">{emailed ? "This sign-in is from somewhere new, so we emailed you a six-digit code. Enter it to go on." : <>{stepUp ? "The app you're using asked for an extra check before going on. " : ""}Enter the code from your authenticator app, use a saved recovery code, or verify with your passkey.</>}</p>
     <form onSubmit={submit} className="space-y-4">
       <FormField label={emailed ? "Code from the email" : "Authenticator or recovery code"} value={code} onChange={(event) => setCode(event.target.value)} autoComplete="one-time-code" autoCapitalize="none" maxLength={32} required />

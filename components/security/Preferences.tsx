@@ -59,7 +59,7 @@ export function Preferences({ initial }: { initial: Prefs }) {
   const set = (patch: Partial<Accessibility>) => setAccessibility((current) => ({ ...current, ...patch }));
 
   return <section aria-labelledby="prefs-title" className="mx-auto my-8 w-full max-w-3xl space-y-5 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="prefs-title" className="text-xl font-semibold">Language, time and accessibility</h2>
+    <h2 id="prefs-title" className="text-xl font-medium">Language, time and accessibility</h2>
     <p className="text-sm opacity-75">Noirly apps use these to show dates, numbers and times your way. Leave a setting on your device&apos;s to follow whichever device you&apos;re on.</p>
     <form className="space-y-4" onSubmit={(event) => { event.preventDefault(); void save(); }}>
       <label className="block space-y-1 text-sm">

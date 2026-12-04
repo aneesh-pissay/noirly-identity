@@ -20,7 +20,7 @@ export function FreezeAccount() {
     }
   }
   return <section aria-labelledby="freeze-title" className="mx-auto my-8 w-full max-w-3xl space-y-3 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="freeze-title" className="text-xl font-semibold">Freeze your account</h2>
+    <h2 id="freeze-title" className="text-xl font-medium">Freeze your account</h2>
     <p className="text-sm opacity-75">If you think someone else has your account, freeze it: nobody can sign in, and every device and app is cut off at once. Every security alert we email has a link to do this too.</p>
     {message && <p role="alert" className="text-sm">{message}</p>}
     <button type="button" disabled={busy} onClick={() => void freeze()} className="rounded-xl border border-[var(--hairline)] px-3 py-2 text-sm disabled:opacity-50">Freeze my account</button>

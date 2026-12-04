@@ -45,7 +45,7 @@ export function PhoneNumber() {
   if (state && !state.available && !state.phone) return null;
 
   return <section aria-labelledby="phone-title" className="mx-auto my-8 w-full max-w-3xl space-y-5 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="phone-title" className="text-xl font-semibold">Phone number</h2>
+    <h2 id="phone-title" className="text-xl font-medium">Phone number</h2>
     <p className="text-sm opacity-75">Optional. A verified number can help confirm it&apos;s you later, but it&apos;s never a way to sign in on its own: phone numbers are too easy to take over. Sending a code needs a sign-in within the last five minutes.</p>
     {message && (
       <p role="status" className="text-sm">

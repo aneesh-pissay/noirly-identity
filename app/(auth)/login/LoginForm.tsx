@@ -180,7 +180,7 @@ export function LoginForm({
   const accountsBlock =
     recentEmails.length > 0 || currentEmail ? (
       <div className="flex flex-col gap-2">
-        <p className="text-xs font-medium uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+        <p className="text-xs font-medium text-[var(--muted-foreground)]">
           {selectAccount ? "Choose an account" : "Accounts on this device"}
         </p>
         {currentEmail && selectAccount ? (
@@ -189,7 +189,7 @@ export function LoginForm({
             className="rounded-xl border border-[var(--hairline)] bg-[var(--surface-2)] px-3 py-3 text-left transition-colors hover:bg-[var(--surface)]"
             onClick={() => goReturnTo(returnTo ?? "/account")}
           >
-            <span className="block text-[10px] uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+            <span className="block text-[0.75rem] text-[var(--muted-foreground)]">
               Continue as
             </span>
             <span className="mt-1 block truncate text-sm">{currentEmail}</span>
@@ -216,7 +216,7 @@ export function LoginForm({
               >
                 {item}
                 {isCurrent ? (
-                  <span className="ml-2 text-[10px] uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+                  <span className="ml-2 text-[0.75rem] text-[var(--muted-foreground)]">
                     current
                   </span>
                 ) : null}

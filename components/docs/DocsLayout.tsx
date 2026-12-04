@@ -55,7 +55,7 @@ export function DocsLayout({ nav, searchIndex, children }: { nav: NavCategory[];
           <div id="docs-drawer" role="dialog" aria-modal="true" aria-label="Documentation"
             className="absolute inset-y-0 left-0 flex w-[min(20rem,88vw)] flex-col border-r border-[var(--hairline)] bg-[var(--bg)] shadow-xl">
             <div className="flex items-center justify-between border-b border-[var(--hairline)] px-4 py-3">
-              <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">Docs</p>
+              <p className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">Docs</p>
               <button type="button" onClick={() => setDrawer(false)} aria-label="Close docs menu"
                 className="flex h-9 w-9 items-center justify-center rounded-lg text-[var(--muted-foreground)] hover:bg-[var(--surface-2)]">
                 <X size={16} aria-hidden />

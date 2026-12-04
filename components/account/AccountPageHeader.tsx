@@ -4,7 +4,7 @@ import type { ReactNode } from "react";
 export function AccountPageHeader({ title, lead, children }: { title: string; lead: string; children?: ReactNode }) {
   return (
     <header className="mb-8 pr-24">
-      <h1 className="font-display text-3xl font-semibold tracking-tight md:text-4xl">{title}</h1>
+      <h1 className="font-display text-3xl font-medium tracking-tight md:text-4xl">{title}</h1>
       <p className="mt-2 max-w-2xl text-[var(--muted-foreground)]">{lead}</p>
       {children}
     </header>

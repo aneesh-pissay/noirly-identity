@@ -71,7 +71,7 @@ export function SpaceDirectory({ spaceId }: { spaceId: string }) {
   if (!dir) return null;
   return (
     <section aria-labelledby={`directory-${spaceId}`} className="space-y-3 rounded-xl border border-[var(--hairline)] p-4 text-sm">
-      <h3 id={`directory-${spaceId}`} className="text-sm font-semibold">Directory</h3>
+      <h3 id={`directory-${spaceId}`} className="text-sm font-medium">Directory</h3>
       {message ? <p role="status" className="text-xs">{message}</p> : null}
 
       <div className="space-y-2">

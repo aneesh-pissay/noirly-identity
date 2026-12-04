@@ -108,7 +108,7 @@ function ConsentForm() {
         />
       ) : null}
       <div className="flex flex-col gap-6">
-        <p className="text-[10px] uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+        <p className="text-[0.75rem] text-[var(--muted-foreground)]">
           It will be able to see and do
         </p>
         <ul aria-label="What the app is asking for" className="flex flex-col divide-y divide-[var(--hairline)] rounded-xl border border-[var(--hairline)]">
@@ -119,7 +119,7 @@ function ConsentForm() {
                 </li>
               ))
             : (scopes.length ? scopes : ["openid"]).map((scope) => (
-                <li key={scope} className="px-4 py-3 font-mono text-sm uppercase tracking-[0.08em]">
+                <li key={scope} className="px-4 py-3 font-mono text-sm">
                   {scope}
                 </li>
               ))}
@@ -145,10 +145,10 @@ function ConsentForm() {
           </Button>
         </form>
         {error ? <Notice tone="error">{error}</Notice> : null}
-        <p className="text-[10px] uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+        <p className="text-[0.75rem] text-[var(--muted-foreground)]">
           Redirect: {redirectUri || "—"}
         </p>
-        <p className="text-[10px] uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+        <p className="text-[0.75rem] text-[var(--muted-foreground)]">
           client_id {clientId}
         </p>
       </div>

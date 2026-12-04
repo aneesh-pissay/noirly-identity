@@ -78,7 +78,7 @@ export function AdminSecurity() {
         <p className="text-xs text-[var(--muted-foreground)]">Both need a sign-in in the last few minutes.</p>
       </form>
       <section aria-labelledby="reviews-title" className="mt-8 space-y-2 border-t border-[var(--hairline)] pt-6">
-        <h2 id="reviews-title" className="text-lg font-semibold">Recoveries to review</h2>
+        <h2 id="reviews-title" className="text-lg font-medium">Recoveries to review</h2>
         <p className="text-xs text-[var(--muted-foreground)]">Requests to remove a second step that came from somewhere risky. Approve only if you&apos;re confident it&apos;s the owner.</p>
         {reviews.length === 0 ? <p className="text-sm">Nothing waiting.</p> : (
           <ul className="space-y-2 text-sm">

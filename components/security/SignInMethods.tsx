@@ -79,7 +79,7 @@ export function SignInMethods({ linked, linkError, provider }: { linked: string 
   const last = total === 1;
 
   return <section id="sign-in-methods" aria-labelledby="methods-title" className="mx-auto my-8 w-full max-w-3xl scroll-mt-8 space-y-5 rounded-2xl border border-[var(--hairline)] p-6">
-    <h2 id="methods-title" className="text-xl font-semibold">Ways to sign in</h2>
+    <h2 id="methods-title" className="text-xl font-medium">Ways to sign in</h2>
     <p className="text-sm opacity-75">Sign in with your email address and a password, an emailed link or code, or a passkey. Your only password or passkey can&apos;t be removed. Adding, removing, linking or unlinking needs a sign-in within the last five minutes.</p>
     {message && <p role="status" className="text-sm">{message}</p>}
     {!methods ? <p role="status">Loading sign-in methods…</p> : (

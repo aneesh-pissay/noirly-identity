@@ -167,7 +167,7 @@ export function SpacesManager({ userId, initialSpaces }: Props) {
         {selected ? (
           <section className="flex flex-col gap-4 border-t border-[var(--hairline)] pt-6">
             <div className="flex flex-wrap items-baseline justify-between gap-2">
-              <h2 className="text-lg font-semibold">{selected.name}</h2>
+              <h2 className="text-lg font-medium">{selected.name}</h2>
               <span className="text-xs text-[var(--muted-foreground)]">You are {ROLE_LABEL[selected.role].toLowerCase()}</span>
             </div>
 

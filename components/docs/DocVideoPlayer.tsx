@@ -178,7 +178,7 @@ export function DocVideoPlayer({ title, video, unavailable, pending = false }: {
                     <button type="button" onClick={() => { seek(chapter.start); setChaptersOpen(false); }}
                       className={`flex w-full items-center justify-between gap-2 rounded-lg px-2.5 py-1.5 text-left text-sm hover:bg-[var(--surface-2)] ${chapterAt === chapter ? "text-[var(--accent)]" : ""}`}>
                       <span>{chapter.title}</span>
-                      <span className="font-mono text-[11px] text-[var(--muted-foreground)]">{clock(chapter.start)}</span>
+                      <span className="font-mono text-[0.75rem] text-[var(--muted-foreground)]">{clock(chapter.start)}</span>
                     </button>
                   </li>
                 ))}

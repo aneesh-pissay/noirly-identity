@@ -153,7 +153,7 @@ export function DocArticleView({ article, category, media }: { article: DocArtic
       body: (
         <table className="w-full border-collapse overflow-hidden rounded-[var(--r-lg)] text-left text-sm">
           <thead>
-            <tr className="border-b border-[var(--hairline)] font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--muted-foreground)]">
+            <tr className="border-b border-[var(--hairline)] text-[0.8125rem] text-[var(--muted-foreground)]">
               <th scope="col" className="py-2 pr-4 font-normal">Who</th>
               <th scope="col" className="py-2 font-normal">What they can do</th>
             </tr>
@@ -231,7 +231,7 @@ export function DocArticleView({ article, category, media }: { article: DocArtic
         <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
           {related.map((item) => (
             <li key={item.id}>
-              <Link href={articleHref(item)} className="group block h-full rounded-[var(--r-lg)] border border-[var(--hairline)] bg-[var(--surface)] p-4 transition-colors hover:border-[var(--accent)]">
+              <Link href={articleHref(item)} className="group block h-full rounded-[var(--r-lg)] border border-[var(--hairline)] bg-[var(--surface)] p-4 transition-colors hover:border-[var(--hairline-strong)]">
                 <span className="flex items-center justify-between gap-2 text-sm font-medium text-[var(--foreground)]">
                   {item.title}
                   <ArrowRight size={14} aria-hidden className="text-[var(--muted-foreground)] transition-transform group-hover:translate-x-0.5" />
@@ -249,7 +249,7 @@ export function DocArticleView({ article, category, media }: { article: DocArtic
     <div className="mx-auto flex w-full max-w-6xl gap-10 px-4 py-8 sm:px-6 sm:py-10">
       <article className="min-w-0 max-w-3xl flex-1" data-doc-article={article.id}>
         <nav aria-label="Breadcrumb">
-          <ol className="flex flex-wrap items-center gap-1.5 font-mono text-[11px] uppercase tracking-[0.12em] text-[var(--muted-foreground)]">
+          <ol className="flex flex-wrap items-center gap-1.5 text-[0.8125rem] text-[var(--muted-foreground)]">
             <li><Link href="/docs" className="hover:text-[var(--foreground)]">Docs</Link></li>
             <li aria-hidden>/</li>
             <li><Link href={categoryHref(category.id)} className="hover:text-[var(--foreground)]">{category.title}</Link></li>
@@ -260,11 +260,11 @@ export function DocArticleView({ article, category, media }: { article: DocArtic
 
         <header className="mt-6">
           <p className="eyebrow">{category.title} — {article.kind === "feature" ? "Feature" : "Guide"}</p>
-          <h1 className="mt-3 font-display text-4xl font-semibold tracking-tight text-[var(--foreground)] md:text-5xl">{article.title}</h1>
+          <h1 className="mt-3 font-display text-4xl font-medium tracking-tight text-[var(--foreground)] md:text-5xl">{article.title}</h1>
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-[var(--muted-foreground)]">{article.summary}</p>
           {article.location ? (
             <p className="mt-4 inline-flex flex-wrap items-center gap-2 text-xs text-[var(--muted-foreground)]">
-              <span className="font-mono uppercase tracking-[0.12em]">Find it</span>
+              <span className="font-mono">Find it</span>
               <span className="rounded-md border border-[var(--hairline)] bg-[var(--surface-2)] px-2 py-0.5 text-[var(--foreground)]">{article.location}</span>
             </p>
           ) : null}
@@ -277,8 +277,8 @@ export function DocArticleView({ article, category, media }: { article: DocArtic
         <div className="mt-12 flex flex-col gap-12">
           {sections.map((section, index) => (
             <section key={section.id} id={section.id} aria-labelledby={`${section.id}-title`} className="scroll-mt-6">
-              <p className="font-mono text-[10px] uppercase tracking-[0.16em] text-[var(--muted-foreground)]">{String(index + 1).padStart(2, "0")}</p>
-              <h2 id={`${section.id}-title`} className="mt-1 font-display text-2xl font-semibold tracking-tight text-[var(--foreground)]">{section.title}</h2>
+              <p className="text-[0.8125rem] text-[var(--muted-foreground)]">{String(index + 1).padStart(2, "0")}</p>
+              <h2 id={`${section.id}-title`} className="mt-1 font-display text-2xl font-medium tracking-tight text-[var(--foreground)]">{section.title}</h2>
               <div className="mt-4">{section.body}</div>
             </section>
           ))}
@@ -300,14 +300,14 @@ export function DocArticleView({ article, category, media }: { article: DocArtic
 
         <nav aria-label="Previous and next" className="mt-12 grid grid-cols-1 gap-3 border-t border-[var(--hairline)] pt-8 sm:grid-cols-2">
           {previous ? (
-            <Link href={articleHref(previous)} rel="prev" className="group rounded-[var(--r-lg)] border border-[var(--hairline)] p-4 hover:border-[var(--accent)]">
-              <span className="flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--muted-foreground)]"><ArrowLeft size={12} aria-hidden /> Previous</span>
+            <Link href={articleHref(previous)} rel="prev" className="group rounded-[var(--r-lg)] border border-[var(--hairline)] p-4 hover:border-[var(--hairline-strong)]">
+              <span className="flex items-center gap-1.5 text-[0.8125rem] text-[var(--muted-foreground)]"><ArrowLeft size={12} aria-hidden /> Previous</span>
               <span className="mt-1 block font-medium text-[var(--foreground)] group-hover:text-[var(--accent)]">{previous.title}</span>
             </Link>
           ) : <span />}
           {next ? (
-            <Link href={articleHref(next)} rel="next" className="group rounded-[var(--r-lg)] border border-[var(--hairline)] p-4 text-right hover:border-[var(--accent)]">
-              <span className="flex items-center justify-end gap-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-[var(--muted-foreground)]">Next <ArrowRight size={12} aria-hidden /></span>
+            <Link href={articleHref(next)} rel="next" className="group rounded-[var(--r-lg)] border border-[var(--hairline)] p-4 text-right hover:border-[var(--hairline-strong)]">
+              <span className="flex items-center justify-end gap-1.5 text-[0.8125rem] text-[var(--muted-foreground)]">Next <ArrowRight size={12} aria-hidden /></span>
               <span className="mt-1 block font-medium text-[var(--foreground)] group-hover:text-[var(--accent)]">{next.title}</span>
             </Link>
           ) : null}
