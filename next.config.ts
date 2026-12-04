@@ -7,6 +7,9 @@ for (const name of Object.keys(process.env)) {
 }
 
 const nextConfig: NextConfig = {
+  experimental: {
+    agentUpgrade: "security",
+  },
   productionBrowserSourceMaps: false,
   poweredByHeader: false,
   ...(process.env.NEXT_DIST_DIR ? { distDir: process.env.NEXT_DIST_DIR } : {}),
